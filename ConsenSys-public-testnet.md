@@ -1,10 +1,13 @@
 ConsenSys operates a public Ethereum testnet.
 
-**Note: do not use accounts or keys that you use on Frontier/livenet/mainnet as you may lose ETH via a replay attack**
-
 **Note: please do not mine on this network as that causes difficulty spikes and long block times after disconnecting.**
 
-It runs on the networkid 2
+Note: Initial Account Nonce (IAN) is 2^20 (instead of 0 in all previous networks).
+All accounts in the state trie have nonce >= IAN.
+Whenever an account is inserted into the state trie it is initialised with nonce = IAN.
+This will protect against replay attacks until 2^20.
+
+The testnet runs on the networkid 2
 
 The bootstrap node:
 
