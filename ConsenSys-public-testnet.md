@@ -34,16 +34,16 @@ If you are having syncing issues, try manually adding a peer:
 
 
 
-### ETH Faucet TODO
+### ETH Faucet
 
 The testnet has a faucet that's useful for acquiring ether without needing to mine. Simply run
 
-`curl -X POST -d 'address=<my address>' http://testnet.consensys.net/faucet`
+`curl -X POST -d 'address=<my address>' http://morden.cloudapp.net/faucet`
 
-and you will receive 1000 ETH
+and you will receive 20 ETH
 
-This responds with the wei amount sent or "Rate limit exceeded". The address of the faucet is
+This responds with the transaction hash or "Rate limit exceeded"`. The address of the faucet is
 
-`0x26ac60acb581516b175010730a2bcee041bb0099`
+`0x9fc6fefd7f33ca29ee17f2bfec944695e5f29caf`
 
 if you want to send some Ether back.
