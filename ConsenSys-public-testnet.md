@@ -40,7 +40,7 @@ The testnet has a faucet that's useful for acquiring ether without needing to mi
 
 `curl -X POST -d 'address=<my address>' http://morden.cloudapp.net/faucet`
 
-and you will receive 20 ETH
+and you will receive 20 ETH. Or `http://morden.cloudapp.net/faucet?address=myaddr`
 
 This responds with the transaction hash or "Rate limit exceeded"`. The address of the faucet is
 
