@@ -1,5 +1,3 @@
-ConsenSys operates a public Ethereum testnet.
-
 **Note: please do not mine on this network as that causes difficulty spikes and long block times after disconnecting.**
 
 Note: Initial Account Nonce (IAN) is 2^20 (instead of 0 in all previous networks).
@@ -17,6 +15,7 @@ The bootstrap node:
 
 The genesis file is located here: 
  http://pastebin.com/raw.php?i=pAad0upj
+(`geth --testnet` appears to override the genesis file with its own, so specifying `--genesis` may not be needed)
 
 # Connecting to the network
 Run
