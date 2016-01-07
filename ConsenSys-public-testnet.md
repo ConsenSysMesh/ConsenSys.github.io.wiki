@@ -10,7 +10,9 @@ The bootstrap node:
 `enode://b1217cbaa440e35ed471157123fe468e19e8b5ad5bedb4b1fdbcbdab6fb2f5ed3e95dd9c24a22a79fdb2352204cea207df27d92bfd21bfd41545e8b16f637499@104.44.138.37:30303`
 
 
-# Connecting to the network
+# Connecting to the network (Morden)
+The ConsenSys public testnet is Morden.
+
 Run
 
 `geth --testnet --bootnodes=enode://b1217cbaa440e35ed471157123fe468e19e8b5ad5bedb4b1fdbcbdab6fb2f5ed3e95dd9c24a22a79fdb2352204cea207df27d92bfd21bfd41545e8b16f637499@104.44.138.37:30303`
