@@ -11,7 +11,7 @@ The bootstrap node:
 
 
 # Connecting to the network (Morden)
-The ConsenSys public testnet is Morden.
+The ConsenSys public testnet is Morden.  (Title of this wiki page is not edited, to preserve the link.)
 
 Run
 
